@@ -1,0 +1,16 @@
+.header {
+    text-align: center;
+    background-color:#f4f4f9 ;
+    color: #1e90ff;
+}
+.header-1 {
+    color: black;
+}
+.header-2 {
+  background-color:#f4f4f9 ;  
+  text-align: left;
+  color: black;
+}
+.ul {
+    font-family:'Courier New', Courier, monospace
+}

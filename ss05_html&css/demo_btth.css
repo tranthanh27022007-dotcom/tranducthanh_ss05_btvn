@@ -1,0 +1,47 @@
+.heading-1{
+    background-color: rgb(48, 141, 188);
+    color: white;
+    text-align: center ;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.body{
+    letter-spacing: 2px;
+}
+.heading-2{
+    color: #0369a1;
+}
+.heading-3{
+    color: #33c2f5;
+}
+.note{
+    color: brown;
+}
+
+.service-item{
+    list-style: none;
+    cursor: pointer;
+}
+.service-item:focus{
+ background-color: #33c2f5;
+ 
+}
+.service-item:active{
+    border: #33c2f5;
+ color: #33c2f5;
+}
+
+.link{
+    color: blue ;
+    font-weight: 600;
+}
+.link:hover{
+    color: #0369a1;
+}
+.footer{
+    background-color: rgb(48, 141, 188);
+    color: white;
+    text-align: center ;
+    line-height: 10px;
+    letter-spacing: 2px;
+    font-size: 35px;
+}
